@@ -470,14 +470,13 @@ public class FileUnityServiceNewToolsTests
     }
 
     [Test]
-    public void CreateUiLayoutAsync_TargetNotFound_Throws()
+    public async Task CreateUiLayoutAsync_TargetNotFound_Throws()
     {
         string proj = _mockFs.Path.GetFullPath(@"C:\proj");
         _mockFs.Directory.CreateDirectory(proj);
         _mockFs.Directory.CreateDirectory(_mockFs.Path.Combine(proj, "Assets"));
         _mockFs.Directory.CreateDirectory(_mockFs.Path.Combine(proj, "Assets", "Scenes"));
-
-        Assert.ThrowsAsync<FileNotFoundException>(async () =>
+        await Assert.ThrowsAsync<FileNotFoundException>(async () =>
             await _service.CreateUiLayoutAsync(proj, "Assets/Scenes/NoSuch.unity", "{\"name\":\"X\",\"panels\":[]}"));
     }
 
