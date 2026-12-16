@@ -77,7 +77,7 @@ To upgrade to the latest version:
 dotnet tool update --global UnityMCP.Server
 ```
 
-For local development builds instead of NuGet, use `install-tool.ps1` (see [Skills/SKILL.md](Skills/SKILL.md)).
+For local development builds instead of NuGet, use `install-tool.ps1` (see [Skills/unity-mcp/SKILL.md](Skills/unity-mcp/SKILL.md)).
 
 ### Test Connection
 Use an MCP stdio client such as the official Inspector:
@@ -117,13 +117,13 @@ You can develop and run the MCP Server in a fully containerized environment usin
 - **UnityMcp.Infrastructure/**: File-based Unity service, YAML writer, MetaFileWriter.
 - **UnityMcp.Tests/**: 128 tests in fixture-split files (unit + integration).
 - **Docs/**: Validation pipeline, tool contracts, UI/nav/recipes, and [Docker MCP setup](Docs/docker-mcp-setup.md) (install/run/configure + integration example).
-- **Skills/SKILL.md**: AI agent skill reference.
+- **Skills/unity-mcp/**: Agent Skills package (`SKILL.md` + references) for MCP-compatible hosts.
 
 ---
 
 ## Protocol & API Reference
 
-See [Docs/](Docs/) for tool contracts, validation pipeline, and scenario docs. Tool list and usage are in [Skills/SKILL.md](Skills/SKILL.md).
+See [Docs/](Docs/) for tool contracts, validation pipeline, and scenario docs. Tool list and usage are in [Skills/unity-mcp/](Skills/unity-mcp/SKILL.md).
 
 ---
 
